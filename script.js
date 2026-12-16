@@ -14,6 +14,48 @@ const HIDDEN_REPOS = new Set([
 
 const featuredProjects = [
   {
+    name: "Ostra",
+    subtitle: "Python · React · FastAPI · Ollama",
+    description:
+      "An offline desktop app for searching and analyzing PDF collections with local language models. It indexes documents locally and provides grounded answers with page citations.",
+    repo: "Ostra",
+    screenshotUrl: "Assets/screenshots/Ostra.png",
+    links: [
+      {
+        label: "GitHub",
+        href: "https://github.com/AnikKazi-dev/Ostra",
+      },
+    ],
+  },
+  {
+    name: "Architector",
+    subtitle: "Python · LangGraph · AI",
+    description:
+      "A CLI that analyzes local or GitHub repositories and generates an evidence-grounded ARCHITECTURE.md with validated architecture and sequence diagrams.",
+    repo: "Architector",
+    screenshotUrl: "Assets/screenshots/Architector.png",
+    links: [
+      {
+        label: "GitHub",
+        href: "https://github.com/AnikKazi-dev/Architector",
+      },
+    ],
+  },
+  {
+    name: "RideLingo",
+    subtitle: "Flutter · Gemini · Text-to-Speech",
+    description:
+      "A hands-free language practice app that plays spoken prompts and answers around a timed translation exercise. Sentences are saved locally for offline playback.",
+    repo: "RideLingo",
+    screenshotUrl: "Assets/screenshots/RideLingo.jpg",
+    links: [
+      {
+        label: "GitHub",
+        href: "https://github.com/AnikKazi-dev/RideLingo",
+      },
+    ],
+  },
+  {
     name: "72-Hour Renewable Energy % Predictions",
     subtitle: "Python · TensorFlow · CodeCarbon",
     when: "Sep 2025",
