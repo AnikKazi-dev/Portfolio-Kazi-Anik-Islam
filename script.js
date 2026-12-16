@@ -10,6 +10,9 @@ const HIDDEN_REPOS = new Set([
   "AnikKazi-dev",
   "Remove-red-grid-line-from-multiple-ECG-images-Jupyter-notebook",
   "Robot-VS-Zombie-Unity_engine-",
+  "Ostra",
+  "Architector",
+  "RideLingo",
 ]);
 
 const featuredProjects = [
